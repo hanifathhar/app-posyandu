@@ -30,7 +30,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import logoPic from "@/public/logo1.png";
+import logoPic from "@/public/logo2.png";
 import tapselLogo from "@/public/images/logo-tapsel.png";
 import bgBack from "@/public/images/bg_log.png";
 
