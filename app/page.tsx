@@ -52,7 +52,7 @@ import bgBack from "@/public/images/bg_back.png";
 const HERO_SLIDES = [
   {
     id: 1,
-    image: "/images/banner-x.jpeg",
+    image: "/images/banner-s.png",
     tabLabel: "Posyandu & Kesehatan",
     badge: "Transformasi Layanan Primer Posyandu",
     badgeColors: ["bg-rose-400", "bg-sky-400", "bg-amber-400", "bg-emerald-400"],
